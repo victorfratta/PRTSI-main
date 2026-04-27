@@ -1,0 +1,16 @@
+# Environnement virtuel
+venv/
+
+# Cache python
+__pycache__/
+*.pyc
+
+# Données
+*.npy
+*.csv
+
+# Modèles sauvegardés
+*.pt
+
+# VS Code
+.vscode/

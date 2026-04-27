@@ -1,0 +1,23 @@
+{
+  "batch_size": 50,
+  "dropout": 0.25899594443482726,
+  "epochs": 300,
+  "gcn_hidden": 32,
+  "gcn_k": 3,
+  "gcn_threshold": null,
+  "kan_n_knots": 8,
+  "kan_order": 3,
+  "kan_t_max": 1.0,
+  "kan_t_min": 0.0,
+  "layers_mixed": 4,
+  "layers_x": 3,
+  "lr": 0.0098630363795926,
+  "moe_beta": 1.0,
+  "moe_negative_slope": 0.01,
+  "monotone_method": "original",
+  "nodes_mixed": 32,
+  "nodes_x": 16,
+  "use_gcn": true,
+  "use_lsuv_init": false,
+  "weight_decay": 4.9187270275472496e-05
+}
